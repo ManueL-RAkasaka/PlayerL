@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=PlayerL
+Comment=Reproductor MP3 flotante ultracompacto
+Exec=python3 /usr/local/share/PlayerL/player.py %F
+Icon=PlayerL
+Terminal=false
+Type=Application
+Categories=Audio;Video;Player;
+MimeType=audio/mpeg;audio/x-mp3;
